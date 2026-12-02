@@ -681,7 +681,7 @@ export default function LandingClient() {
               </p>
 
               <a
-                href="https://buy.stripe.com/dRmfZhatxdKsdnofep2Ry0A?prefilled_promo_code=FOCUS10"
+                href="https://whop.com/checkout/plan_e0QSNxfC72CV8"
                 className="inline-block bg-[#a9812f] text-white font-bold text-lg px-10 py-4 rounded-full hover:bg-[#8a691f] hover:scale-[1.02] transition-all shadow-lg w-full sm:w-auto pulse-glow"
               >
                 {t.pricing.cta} →
@@ -691,12 +691,6 @@ export default function LandingClient() {
                 className="block mt-4 text-sm font-semibold text-[#8a691f] underline underline-offset-4 hover:text-[#6d541f] transition"
               >
                 {t.pricing.ctaCrypto}
-              </a>
-              <a
-                href="https://whop.com/checkout/plan_e0QSNxfC72CV8"
-                className="block mt-3 text-sm font-semibold text-[#8a691f] underline underline-offset-4 hover:text-[#6d541f] transition"
-              >
-                {t.pricing.ctaOtros}
               </a>
             </div>
           </div>
