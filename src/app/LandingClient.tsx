@@ -692,6 +692,12 @@ export default function LandingClient() {
               >
                 {t.pricing.ctaCrypto}
               </a>
+              <a
+                href="https://whop.com/checkout/plan_e0QSNxfC72CV8"
+                className="block mt-3 text-sm font-semibold text-[#8a691f] underline underline-offset-4 hover:text-[#6d541f] transition"
+              >
+                {t.pricing.ctaOtros}
+              </a>
             </div>
           </div>
         </div>

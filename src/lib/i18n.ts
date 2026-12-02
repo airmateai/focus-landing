@@ -229,6 +229,7 @@ export const dict = {
       warning: "El precio sube pronto — quien entra ahora con precio de fundador lo mantiene para siempre.",
       cta: "Únete a Focus",
       ctaCrypto: "O paga con cripto",
+      ctaOtros: "Más métodos de pago",
       subCta: "Cancela cuando quieras. Sin permanencia.",
     },
     finalCta: {
@@ -465,6 +466,7 @@ export const dict = {
       warning: "The price is going up soon — whoever joins now at founder pricing keeps it forever.",
       cta: "Join Focus",
       ctaCrypto: "Or pay with crypto",
+      ctaOtros: "More payment methods",
       subCta: "Cancel anytime. No commitment.",
     },
     finalCta: {
