@@ -222,9 +222,9 @@ export const dict = {
     pricing: {
       kicker: "Precio de fundador",
       title: "Únete ahora, antes de que suba el precio",
-      price: "10€",
+      price: "49,99€",
       nextPrice: "49,99€",
-      period: "el primer mes",
+      period: "/mes",
       afterPrice: "Después 49,99€/mes",
       warning: "El precio sube pronto — quien entra ahora con precio de fundador lo mantiene para siempre.",
       cta: "Únete a Focus",
@@ -458,9 +458,9 @@ export const dict = {
     pricing: {
       kicker: "Founder pricing",
       title: "Join now, before the price goes up",
-      price: "€10",
+      price: "€49.99",
       nextPrice: "€49.99",
-      period: "first month",
+      period: "/month",
       afterPrice: "Then €49.99/mo",
       warning: "The price is going up soon — whoever joins now at founder pricing keeps it forever.",
       cta: "Join Focus",
